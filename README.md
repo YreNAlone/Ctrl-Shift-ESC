@@ -84,6 +84,8 @@ Ctrl-Shift-ESC/
 └── README.md             # Dokumentasi proyek
 ```
 
-### Schematic
+---
+
+## Schematic
 
 ![SI-CTRL+ESC Schematic](images/Skematik.jpg)
