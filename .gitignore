@@ -1,0 +1,64 @@
+# ==========================================
+# KiCad
+# ==========================================
+*-backups/
+_autosave-*
+*.lck
+*.bak
+*.bck
+*.tmp
+*.kicad_prl
+fp-info-cache
+*.drl.map
+*.gbr.map
+
+# ==========================================
+# STM32CubeIDE / Embedded Build Artifacts
+# ==========================================
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+.metadata/
+
+# ==========================================
+# LTspice Simulation Outputs
+# ==========================================
+*.raw
+*.op.raw
+*.log
+*.net
+*.fft
+
+# ==========================================
+# OS & Editor Temporary Files
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+
+# ==========================================
+# Raw Context Drafts
+# ==========================================
+Konteks/
+
+# ==========================================
+# Explicitly Keep Core Hardware & Datasheets
+# ==========================================
+!datasheets/
+!datasheets/*.pdf
+!images/
+!images/*
+!PCB/
+!PCB/*.kicad_pro
+!PCB/*.kicad_sch
+!PCB/*.kicad_pcb
